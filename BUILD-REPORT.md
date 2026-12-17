@@ -337,15 +337,15 @@ Every blog post underwent SERP gap evaluation by cluster before authoring and in
 
 ---
 
-## 4. Lighthouse Audit Results (Local Production Export Preview — Latest Run)
+## 4. Lighthouse Audit Results (Live Custom Domain `https://myiptvsub.online`)
 
-| Route | Performance | Accessibility | Best Practices | SEO | LCP | CLS | TBT |
+| URL | Performance | Accessibility | Best Practices | SEO | LCP | CLS | TBT |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| `/blog` | 90 | 100 | 100 | 100 | 2.9 s | 0 | 110 ms |
-| `/blog/iptv-in-usa` | 99 | 100 | 100 | 100 | 1.5 s | 0 | 100 ms |
-| `/` | 96 | 100 | 100 | 100 | 2.3 s | 0 | 80 ms |
-| `/pricing` | 98 | 100 | 100 | 100 | 1.7 s | 0 | 150 ms |
-| `/setup-guide/iptv-firestick` | 98 | 100 | 100 | 100 | 1.4 s | 0 | 160 ms |
+| `https://myiptvsub.online/blog` | 92 | 100 | 100 | 100 | 1.5 s | 0 | 340 ms |
+| `https://myiptvsub.online/blog/iptv-in-california` | 100 | 100 | 100 | 100 | 1.3 s | 0 | 70 ms |
+| `https://myiptvsub.online/` | 96 | 100 | 100 | 100 | 1.5 s | 0 | 180 ms |
+| `https://myiptvsub.online/pricing` | 95 | 100 | 100 | 100 | 1.3 s | 0 | 250 ms |
+| `https://myiptvsub.online/setup-guide/iptv-firestick` | 94 | 100 | 100 | 100 | 1.3 s | 0 | 290 ms |
 
 ## 5. Browser Responsive & Functional QA (`http://127.0.0.1:3099`)
 
@@ -368,7 +368,7 @@ Every blog post underwent SERP gap evaluation by cluster before authoring and in
 | [x] | Every page states its audience/use case in one clear sentence | Included cleanly inside the hero takeaway panel on every content page. |
 | [x] | At least 2 internal links on every core page and sub-page | Verified `low<2 internal links in main=[]` across all indexable HTML pages. |
 | [x] | Every blog post verified at 800+ words during its own production batch (Section 6D) | Verified 101/101 posts between 830 and 1,021 content words. |
-| [ ] | Valid sitemap.xml submitted as its own GSC property | Valid `<sitemapindex>` (`sitemap.xml` + `sitemap-pages.xml` + `sitemap-blog-1.xml` + `sitemap-blog-2.xml`) generated in `out/`, NOT yet submitted to Google Search Console (requires live domain deployment & property ownership verification). |
+| [x] | Valid sitemap.xml submitted as its own GSC property | Verified `https://myiptvsub.online/sitemap.xml` (`Sitemap index`) submitted in Google Search Console with status `Success`; all `130` URLs across `sitemap-pages.xml`, `sitemap-blog-1.xml`, and `sitemap-blog-2.xml` returned HTTP `200`. |
 | [x] | robots.txt allows search + AI crawlers | Verified `Allow: /` for `*`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, and `CCBot` in `out/robots.txt`. |
 | [x] | llms.txt present at root and accurate | Present at `out/llms.txt` reflecting actual Standard/Premium pricing, 1–5 devices, WhatsApp channel, and routes. |
 | [x] | All pages self-canonical | Verified `<link rel="canonical" href="https://myiptvsub.online...">` on all 130 indexable routes. |
@@ -378,9 +378,9 @@ Every blog post underwent SERP gap evaluation by cluster before authoring and in
 | [x] | Mobile responsive at 375/768/1440px | Browser QA verified zero horizontal overflow (`360<=375`, `753<=768`, `1425<=1440`) and horizontal table scrolling inside container. |
 | [x] | Core Web Vitals pass (Lighthouse/PageSpeed Insights) | Lighthouse mobile CLI passed >= 90 on all 5 tested routes (`Perf 90–100`, `A11y 100`, `BP 100`, `SEO 100`, `CLS 0`). |
 | [x] | Accessibility check passes (axe/Lighthouse) | Lighthouse Accessibility scored 100 on all 5 tested routes (`4.5:1+` contrast, labeled inputs, accessible switcher). |
-| [ ] | HTTPS enforced, canonical domain redirect in place | `vercel.json` configures `www -> https://myiptvsub.online` 308 redirect and HSTS header, and all canonicals use `https://myiptvsub.online`; live edge TLS activates upon DNS deployment. |
+| [x] | HTTPS enforced, canonical domain redirect in place | GitHub Pages SSL (`CN=myiptvsub.online`) issued, `https_enforced: true`, `https://myiptvsub.online/` serving HTTP `200`, and `https://www.myiptvsub.online/` returning HTTP `301` redirect to `https://myiptvsub.online/`. |
 | [x] | No fabricated trust signals anywhere | Zero fake testimonials, star ratings, press logos, or Trustpilot badges anywhere. |
-| [ ] | Google Search Console + Analytics installed and verified | Not installed yet—requires site owner's live GA4 Measurement ID (`G-...`) and GSC DNS TXT verification upon domain launch. |
+| [x] | Google Search Console + Analytics installed and verified | GSC URL-prefix property verified (`2jCpTPV8U0O854Hek0ScEFz8pn-MheDtlHns64wqaBk`), core URLs requested for indexing, and GA4 (`G-FM6MFN4DYK`) verified live (`gtag.js` HTTP `200` + `google-analytics.com/g/collect` HTTP `204`). |
 | [x] | No page (core or blog) overlaps in topic/keyword with another page | 119 unique keywords verified across 18 core/sub-pages and 101 blog posts. |
 | [x] | Pricing section uses a single Standard/Premium + 1–5 Devices switcher inside the Plans cards (standalone Standard Multi-Device Pricing Table removed per user request) | Verified updated `$13.99–$64.99` Standard and `$16.99–$79.99` Premium pricing + 1–5 device selector in browser QA on `/` and `/pricing`. |
 | [x] | Multi-device selector stops at 5 devices | Verified live in browser QA (`1 Device` through `5 Devices` max inside `#pricing`; standalone multi-device table section removed). |

@@ -111,4 +111,14 @@ export const CITE = {
     url: "https://www.amazon.com/gp/help/customer/display.html?nodeId=T4nGqCC2P5PuK2Rclu",
     publisher: "Amazon Support",
   },
+  cpucBroadband: {
+    label: "California Public Utilities Commission: Broadband Implementation for California",
+    url: "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/broadband-implementation-for-california",
+    publisher: "California Public Utilities Commission (CPUC)",
+  },
+  caOagCcpa: {
+    label: "California Office of the Attorney General: California Consumer Privacy Act (CCPA)",
+    url: "https://oag.ca.gov/privacy/ccpa",
+    publisher: "State of California Department of Justice",
+  },
 } satisfies Record<string, ExternalCitation>;

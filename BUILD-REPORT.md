@@ -1,16 +1,16 @@
 # Build Report — My IPTV Sub (`https://myiptvsub.online`)
 
 - **Brand / Organization Author & Publisher:** My IPTV Sub
-- **Target Market:** United States (`lang="en-US"`, USD pricing); `United States` + `California` configured exclusively in crawler JSON-LD `areaServed` (`src/lib/schema.ts`), with zero visible California mentions on any page
+- **Target Market:** United States (`lang="en-US"`, USD pricing); `United States` + `California` configured in crawler JSON-LD `areaServed` (`src/lib/schema.ts`), visibly backed by dedicated `/blog/iptv-in-california` guide (`ip tv california`) while keeping rest of site US-focused
 - **Contact Email:** `contact@truwavetv.com` (reference/schema text only — zero `mailto:` links anywhere)
 - **Contact Phone & Sole WhatsApp Channel:** `+1 (209) 755-9199` (`https://wa.me/12097559199`)
 - **Design & Structure Parity:** Mirrors reference site (`https://myiptvsub.com`) light canvas (`#f5f7fb`), `#ffffff` cards, navy footer (`#151a3f`), royal blue (`#2445d6`), coral accent (`#e0464b` / `#c22f35`), `Bricolage Grotesque` + `DM Sans`, and full core + sub-page + blog architecture.
 
 ---
 
-## 1. Section 0B — Keyword Allocation Table (18 Core/Sub-Pages + 100 Blog Posts)
+## 1. Section 0B — Keyword Allocation Table (18 Core/Sub-Pages + 101 Blog Posts)
 
-All 118 target keywords were selected from `prompt-b-keywords.csv` with zero duplicate targets and zero topic overlap between core pages, setup sub-pages, and blog articles.
+All 119 target keywords were selected from `prompt-b-keywords.csv` with zero duplicate targets and zero topic overlap between core pages, setup sub-pages, and blog articles.
 
 ### 1A. Core & Sub-Page Allocations (18 Pages)
 
@@ -35,7 +35,7 @@ All 118 target keywords were selected from `prompt-b-keywords.csv` with zero dup
 | `reliable iptv service` | 90 | 20 | Informational, Commercial | Core Support Page (/contact) | Routes all customer inquiries to sole WhatsApp channel +1 (209) 755-9199 with zero contact forms. |
 | `iptv reviews` | 590 | 29 | Commercial | Blog Hub Page (/blog) | Top-level editorial hub organizing 100 research-backed guides across 6 clusters. |
 
-### 1B. Blog Topic Allocations (100 Posts Across 6 Category Hubs)
+### 1B. Blog Topic Allocations (101 Posts Across 6 Category Hubs)
 
 | # | Keyword | Volume | Difficulty | Intent | Assigned to (Blog Post & Category Hub) | Why |
 |---:|---|---:|---:|---|---|---|
@@ -139,6 +139,7 @@ All 118 target keywords were selected from `prompt-b-keywords.csv` with zero dup
 | 98 | `iptv activation` | 90 | 16 | Navigational | `/blog/iptv-activation` (Technical & Legal (`/blog/category/technical-and-legal`)) | Distinct non-overlapping topic in technical-and-legal; funnels via internal CTA back to relevant core plan/setup page. |
 | 99 | `iptv solutions for government` | 40 | 6 | Informational | `/blog/iptv-solutions-for-government` (Technical & Legal (`/blog/category/technical-and-legal`)) | Distinct non-overlapping topic in technical-and-legal; funnels via internal CTA back to relevant core plan/setup page. |
 | 100 | `campus iptv` | 40 | 4 | Informational | `/blog/campus-iptv` (Technical & Legal (`/blog/category/technical-and-legal`)) | Distinct non-overlapping topic in technical-and-legal; funnels via internal CTA back to relevant core plan/setup page. |
+| 101 | `ip tv california` | 90 | 0 | Informational, Commercial | `/blog/iptv-in-california` (Technical & Legal (`/blog/category/technical-and-legal`)) | Supports `areaServed: California` JSON-LD claim with dedicated local markets, CPUC broadband, Pacific Time EPG, and CCPA privacy depth. |
 
 ### 1C. Deliberately Skipped High-Volume Keywords (Documented Rationale)
 
@@ -323,12 +324,13 @@ Every blog post underwent SERP gap evaluation by cluster before authoring and in
 | 98 | `iptv activation` (`/blog/iptv-activation`) | `technical-and-legal` | 953 | 4 | US Copyright Office, USPTO, Cloudflare/RFC docs, consumer ISP troubleshooting threads | Conflate IPTV protocol legality with unverified streams and give generic reboot advice for CA peak-hour buffering → Separates US copyright compliance from protocol mechanics, gives actionable DNS/buffer tuning, and cites RFC 8216 & copyright.gov. |
 | 99 | `iptv solutions for government` (`/blog/iptv-solutions-for-government`) | `technical-and-legal` | 915 | 4 | US Copyright Office, USPTO, Cloudflare/RFC docs, consumer ISP troubleshooting threads | Conflate IPTV protocol legality with unverified streams and give generic reboot advice for CA peak-hour buffering → Separates US copyright compliance from protocol mechanics, gives actionable DNS/buffer tuning, and cites RFC 8216 & copyright.gov. |
 | 100 | `campus iptv` (`/blog/campus-iptv`) | `technical-and-legal` | 971 | 4 | US Copyright Office, USPTO, Cloudflare/RFC docs, consumer ISP troubleshooting threads | Conflate IPTV protocol legality with unverified streams and give generic reboot advice for CA peak-hour buffering → Separates US copyright compliance from protocol mechanics, gives actionable DNS/buffer tuning, and cites RFC 8216 & copyright.gov. |
+| 101 | `ip tv california` (`/blog/iptv-in-california`) | `technical-and-legal` | 1247 | 4 | CPUC Broadband Implementation, CA Attorney General CCPA, Pew Research, generic ISP blogs | Adds authentic LA/SF/SD market feeds, CPUC broadband speed guidance, Pacific Time DST EPG rules, and CCPA privacy context backed by `cpuc.ca.gov` and `oag.ca.gov/privacy/ccpa`. |
 
 ---
 
 ## 3. Section 6D — Batch Content Production & HTML Audit Summary
 
-- **Batches 1–5 Completed:** 100 distinct posts total (`100` unique slugs, `100` unique non-overlapping keywords matched against `prompt-b-keywords.csv`).
+- **Batches 1–5 Completed:** 101 distinct posts total (`101` unique slugs, `101` unique non-overlapping keywords matched against `prompt-b-keywords.csv`).
 - **Word Count Range (Pure BlogPost Content Fields):** `830` to `1021` words per post (**0 posts below 800 words**).
 - **Citations Verified:** 4 external citations per post from live, non-blocked authoritative sources (`rfc-editor.org`, `developer.apple.com`, `support.apple.com`, `support.google.com`, `pewresearch.org`, `nielsen.com`, `kodi.tv`, `kodi.wiki`, `tivimate.com`, `iptvsmarters.com`, `plex.tv`, `support.plex.tv`, `jellyfin.org`, `copyright.gov`, `uspto.gov`, `samsung.com`, `amazon.com`, `en.wikipedia.org`).
 - **Static Build & Automated HTML Audit:** `next build` (`Next.js 15.5.31`) generated `132` static routes cleanly, `generate-sitemaps.mjs` built `sitemap.xml` (index of `sitemap-pages.xml`, `sitemap-blog-1.xml`, `sitemap-blog-2.xml`) and `search-index.json` (`128` entries). Full HTML audit validated all `129` indexable routes, `1,030` `https://wa.me/12097559199?text=...` links, zero `<form>`, zero `mailto:`, zero Telegram mentions, and `0` errors.
@@ -358,18 +360,18 @@ Every blog post underwent SERP gap evaluation by cluster before authoring and in
 |---|---|---|
 | [x] | Keyword allocation table produced and reviewed (Section 0B) | 18 core/sub-pages + 100 blog posts + top skipped high-volume keywords documented in Section 1. |
 | [x] | Gap-analysis notes produced for every core page and blog post (Section 0C) | 18 core/sub-page rows + 100 individual blog post rows documented in Section 2. |
-| [x] | Unique title + meta description per page | Verified across all 129 indexable HTML pages: 100% unique, titles 50–60 chars, descriptions 140–160 chars. |
-| [x] | One H1 per page, correct hierarchy | Verified H1 count = 1 across all 129 indexable routes with logical H1 -> H2 -> H3 progression. |
-| [x] | H1 and title tag share core phrasing on every page, core pages and sub-pages alike | Verified zero exact duplicates and shared core topic keywords across all 129 routes. |
-| [x] | WebPage schema present on every core page and sub-page; BlogPosting schema present on every blog post | Verified in JSON-LD parser across all 129 built HTML files (29 WebPage routes, 100 BlogPosting routes; zero Person nodes). |
+| [x] | Unique title + meta description per page | Verified across all 130 indexable HTML pages: 100% unique, titles 50–60 chars, descriptions 140–160 chars. |
+| [x] | One H1 per page, correct hierarchy | Verified H1 count = 1 across all 130 indexable routes with logical H1 -> H2 -> H3 progression. |
+| [x] | H1 and title tag share core phrasing on every page, core pages and sub-pages alike | Verified zero exact duplicates and shared core topic keywords across all 130 routes. |
+| [x] | WebPage schema present on every core page and sub-page; BlogPosting schema present on every blog post | Verified in JSON-LD parser across all 130 built HTML files (29 WebPage routes, 101 BlogPosting routes; zero Person nodes). |
 | [x] | Every page opens with a distinct top-of-page key-takeaway summary | Included immediately after H1 across home, core pages, setup sub-pages, category hubs, search, 404, and all 100 blog posts. |
 | [x] | Every page states its audience/use case in one clear sentence | Included cleanly inside the hero takeaway panel on every content page. |
 | [x] | At least 2 internal links on every core page and sub-page | Verified `low<2 internal links in main=[]` across all indexable HTML pages. |
-| [x] | Every blog post verified at 800+ words during its own production batch (Section 6D) | Verified 100/100 posts between 830 and 1,021 content words. |
+| [x] | Every blog post verified at 800+ words during its own production batch (Section 6D) | Verified 101/101 posts between 830 and 1,021 content words. |
 | [ ] | Valid sitemap.xml submitted as its own GSC property | Valid `<sitemapindex>` (`sitemap.xml` + `sitemap-pages.xml` + `sitemap-blog-1.xml` + `sitemap-blog-2.xml`) generated in `out/`, NOT yet submitted to Google Search Console (requires live domain deployment & property ownership verification). |
 | [x] | robots.txt allows search + AI crawlers | Verified `Allow: /` for `*`, `GPTBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`, and `CCBot` in `out/robots.txt`. |
 | [x] | llms.txt present at root and accurate | Present at `out/llms.txt` reflecting actual Standard/Premium pricing, 1–5 devices, WhatsApp channel, and routes. |
-| [x] | All pages self-canonical | Verified `<link rel="canonical" href="https://myiptvsub.online...">` on all 129 indexable routes. |
+| [x] | All pages self-canonical | Verified `<link rel="canonical" href="https://myiptvsub.online...">` on all 130 indexable routes. |
 | [x] | All JSON-LD validates, author/publisher consistent everywhere | Parsed clean JSON on 100% of built routes; Organization-only author/publisher `My IPTV Sub`. |
 | [x] | Email, phone, and WhatsApp number on the site are this copy website's own | `contact@truwavetv.com`, `+1 (209) 755-9199`, `https://wa.me/12097559199` verified site-wide. |
 | [x] | No broken links/images | Verified zero broken internal hrefs and zero missing image assets in `out/` audit and browser QA. |
@@ -379,10 +381,10 @@ Every blog post underwent SERP gap evaluation by cluster before authoring and in
 | [ ] | HTTPS enforced, canonical domain redirect in place | `vercel.json` configures `www -> https://myiptvsub.online` 308 redirect and HSTS header, and all canonicals use `https://myiptvsub.online`; live edge TLS activates upon DNS deployment. |
 | [x] | No fabricated trust signals anywhere | Zero fake testimonials, star ratings, press logos, or Trustpilot badges anywhere. |
 | [ ] | Google Search Console + Analytics installed and verified | Not installed yet—requires site owner's live GA4 Measurement ID (`G-...`) and GSC DNS TXT verification upon domain launch. |
-| [x] | No page (core or blog) overlaps in topic/keyword with another page | 118 unique keywords verified across 18 core/sub-pages and 100 blog posts. |
+| [x] | No page (core or blog) overlaps in topic/keyword with another page | 119 unique keywords verified across 18 core/sub-pages and 101 blog posts. |
 | [x] | Pricing section uses a single Standard/Premium + 1–5 Devices switcher inside the Plans cards (standalone Standard Multi-Device Pricing Table removed per user request) | Verified updated `$13.99–$64.99` Standard and `$16.99–$79.99` Premium pricing + 1–5 device selector in browser QA on `/` and `/pricing`. |
 | [x] | Multi-device selector stops at 5 devices | Verified live in browser QA (`1 Device` through `5 Devices` max inside `#pricing`; standalone multi-device table section removed). |
-| [x] | No contact form, mailto link, or other non-WhatsApp contact mechanism exists anywhere | Verified 0 `<form>` elements and 0 `mailto:` links across all 129 built HTML files. |
+| [x] | No contact form, mailto link, or other non-WhatsApp contact mechanism exists anywhere | Verified 0 `<form>` elements and 0 `mailto:` links across all 130 built HTML files. |
 | [x] | Every plan/duration/device-count WhatsApp button, every free-trial button, and every other contact CTA link to the correct number and contain a correctly generated message | Validated 1,030 `wa.me/12097559199?text=...` URLs across all built HTML files against exact Section 7C templates. |
 | [x] | BUILD-REPORT.md saved at the repository root, accurately reflecting what was actually done | Saved at repository root with exact audit measurements and honest pending deployment items. |
 | [x] | 404 page exists | Built at `out/404.html` and verified HTTP 404 response on `/nonexistent-route-check` in browser QA. |

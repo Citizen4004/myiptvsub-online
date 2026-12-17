@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --color-canvas: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef1f8;
+  --color-edge: #dce2ee;
+  --color-fg: #151a3f;
+  --color-ink: #0d1230;
+  --color-muted: #4a5372;
+  --color-navy: #151a3f;
+  --color-on-navy: #e7eaf7;
+  --color-on-navy-muted: #b4bbdb;
+  --color-blue: #2445d6;
+  --color-blue-ink: #1d39b5;
+  --color-blue-soft: #e8edff;
+  --color-sky: #7d95ff;
+  --color-coral: #e0464b;
+  --color-coral-ink: #c22f35;
+  --color-coral-soft: #fdeaea;
+  --color-wa: #25d366;
+  --radius-card: 20px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-canvas);
+    color: var(--color-fg);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+  }
+}
+
+.wrap {
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .wrap {
+    padding-inline: 1.5rem;
+  }
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(36, 69, 214, 0.14) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.bg-grid-masked {
+  background-image: radial-gradient(rgba(36, 69, 214, 0.16) 1px, transparent 0);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(at 70% 30%, #000, transparent 72%);
+  -webkit-mask-image: radial-gradient(at 70% 30%, #000, transparent 72%);
+}

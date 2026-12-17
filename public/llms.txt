@@ -1,0 +1,52 @@
+# My IPTV Sub (myiptvsub.online)
+
+> Reliable IPTV service for US households — up to +33K worldwide live channels, +120K movies & TV shows on demand, 4K/FHD/HD streaming, and instant WhatsApp support with no contracts or auto-renewal.
+
+## About My IPTV Sub
+- Brand: My IPTV Sub (Organization)
+- Domain: https://myiptvsub.online
+- Primary Market: United States (`en-US`)
+- Contact Email: contact@truwavetv.com
+- WhatsApp & Phone Support: +1 (209) 755-9199 (https://wa.me/12097559199)
+- Sole Ordering & Support Channel: WhatsApp (no web checkout forms, no mailto forms)
+
+## Pricing Plans (USD, No Auto-Renewal)
+All plans cover 1 to 5 simultaneous devices across 1, 3, 6, and 12-month durations.
+
+### Standard Plan
++17K Worldwide Channels, +100K Movies and TV Shows, FHD & HD Channels, Instant Activation!, Free update (TVs and VODs), AntiFreeze Technology, TV Guide (EPG), M3U & MAG Format, 99% Uptime Servers, Worldwide Access.
+- 1 Device: 1 Month $13.99 | 3 Months $28.99 | 6 Months $44.99 | 12 Months $64.99
+- 2 Devices: 1 Month $24.99 | 3 Months $48.99 | 6 Months $74.99 | 12 Months $94.99
+- 3 Devices: 1 Month $33.99 | 3 Months $63.99 | 6 Months $94.99 | 12 Months $124.99
+- 4 Devices: 1 Month $41.99 | 3 Months $78.99 | 6 Months $119.99 | 12 Months $159.99
+- 5 Devices: 1 Month $53.99 | 3 Months $96.99 | 6 Months $134.99 | 12 Months $184.99
+
+### Premium Plan
++33K Worldwide Channels, +120K Movies and TV Shows, 4K, FHD & HD Channels, Instant Activation!, Free update (TVs and VODs), AntiFreeze Technology, TV Guide (EPG), M3U & MAG Format, 99% Uptime Servers, Worldwide Access.
+- 1 Device: 1 Month $16.99 | 3 Months $34.99 | 6 Months $54.99 | 12 Months $79.99
+- 2 Devices: 1 Month $27.99 | 3 Months $54.99 | 6 Months $84.99 | 12 Months $129.99
+- 3 Devices: 1 Month $36.99 | 3 Months $69.99 | 6 Months $109.99 | 12 Months $159.99
+- 4 Devices: 1 Month $44.99 | 3 Months $84.99 | 6 Months $129.99 | 12 Months $189.99
+- 5 Devices: 1 Month $56.99 | 3 Months $102.99 | 6 Months $154.99 | 12 Months $224.99
+
+## Core Pages & Guides
+- Home (IPTV Service): https://myiptvsub.online/
+- Plans & Pricing (IPTV Plans): https://myiptvsub.online/pricing
+- Free 24-Hour Trial: https://myiptvsub.online/free-trial
+- IPTV 4K Streaming: https://myiptvsub.online/4k-iptv
+- IPTV Channel List: https://myiptvsub.online/channels
+- IPTV vs Online TV Comparison: https://myiptvsub.online/compare/iptv-vs-online-tv
+- Setup Guides Hub: https://myiptvsub.online/setup-guide
+- Device Setup Guides: Firestick (/setup-guide/iptv-firestick), Samsung & LG Smart TV (/setup-guide/iptv-smart-tv), Apple TV (/setup-guide/iptv-apple-tv), Android TV & Phones (/setup-guide/iptv-android), iPhone & iPad (/setup-guide/iptv-iphone-ipad), Windows & Mac (/setup-guide/iptv-windows-mac), MAG & IPTV Boxes (/setup-guide/iptv-mag-box)
+- FAQ: https://myiptvsub.online/faq
+- About Us: https://myiptvsub.online/about
+- Contact: https://myiptvsub.online/contact
+- Blog & Reviews: https://myiptvsub.online/blog
+
+## Blog Topic Clusters (100+ In-Depth Guides)
+- Streaming Guides & Fundamentals: https://myiptvsub.online/blog/category/streaming-guides
+- IPTV Players & Apps: https://myiptvsub.online/blog/category/players-and-apps
+- Devices, Boxes & Hardware: https://myiptvsub.online/blog/category/devices-and-hardware
+- Channels, Sports, VOD & DVR: https://myiptvsub.online/blog/category/channels-and-sports
+- Pricing, Plans & Buying Advice: https://myiptvsub.online/blog/category/pricing-and-buying
+- Architecture, Legal & Troubleshooting: https://myiptvsub.online/blog/category/technical-and-legal

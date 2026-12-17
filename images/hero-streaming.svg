@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" role="img" aria-label="4K IPTV streaming interface showing Live TV, Movies, TV Series, and Sports categories on a modern living room smart TV">
+  <defs>
+    <linearGradient id="roomBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f173a" />
+      <stop offset="55%" stop-color="#192458" />
+      <stop offset="100%" stop-color="#22357a" />
+    </linearGradient>
+    <linearGradient id="tvGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10183c" />
+      <stop offset="100%" stop-color="#182766" />
+    </linearGradient>
+    <linearGradient id="skyline" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#1d39b5" />
+      <stop offset="45%" stop-color="#2445d6" />
+      <stop offset="100%" stop-color="#c22f35" />
+    </linearGradient>
+    <linearGradient id="tile1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0464b" />
+      <stop offset="100%" stop-color="#b52329" />
+    </linearGradient>
+    <linearGradient id="tile2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b5bf0" />
+      <stop offset="100%" stop-color="#1d39b5" />
+    </linearGradient>
+    <linearGradient id="tile3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    <linearGradient id="tile4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16a34a" />
+      <stop offset="100%" stop-color="#14532d" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#090e26" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Ambient Room Backdrop -->
+  <rect width="1280" height="760" fill="url(#roomBg)" />
+  <circle cx="960" cy="140" r="240" fill="#2445d6" opacity="0.22" />
+  <circle cx="260" cy="640" r="220" fill="#e0464b" opacity="0.16" />
+
+  <!-- Subtle Wall Panel Lines -->
+  <rect x="0" y="610" width="1280" height="150" fill="#0d1230" opacity="0.7" />
+  <rect x="220" y="628" width="840" height="22" rx="11" fill="#1e2756" />
+
+  <!-- Smart TV Bezel -->
+  <g filter="url(#softShadow)">
+    <rect x="88" y="54" width="1104" height="584" rx="24" fill="#0b0f24" stroke="#313c73" stroke-width="4" />
+    <rect x="108" y="74" width="1064" height="544" rx="16" fill="url(#tvGlow)" />
+  </g>
+  <!-- TV Stand -->
+  <rect x="590" y="638" width="100" height="26" rx="4" fill="#1a224d" />
+  <rect x="490" y="662" width="300" height="12" rx="6" fill="#28346e" />
+
+  <!-- Top Bar Inside TV UI -->
+  <rect x="140" y="102" width="1000" height="252" rx="18" fill="url(#skyline)" />
+  <!-- Stylized US Cityscape Silhouette -->
+  <path d="M140 314 L240 278 L320 278 L380 230 L420 230 L420 290 L520 252 L570 252 L570 300 L660 220 L710 220 L710 296 L800 248 L860 248 L860 304 L980 264 L1060 264 L1140 308 L1140 354 L140 354 Z" fill="#0d1230" opacity="0.45" />
+  <rect x="260" y="180" width="12" height="134" fill="#e0464b" opacity="0.85" />
+  <rect x="430" y="192" width="10" height="122" fill="#e0464b" opacity="0.85" />
+  <path d="M140 250 Q266 215 435 235 Q620 255 820 272" fill="none" stroke="#ff8a8e" stroke-width="3" opacity="0.7" />
+
+  <!-- Live Stream Badge & 4K UHD Pill -->
+  <rect x="168" y="128" width="184" height="36" rx="18" fill="#0d1230" opacity="0.8" />
+  <circle cx="192" cy="146" r="6" fill="#25d366" />
+  <text x="208" y="152" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">LIVE · UNITED STATES</text>
+
+  <rect x="1002" y="128" width="110" height="44" rx="12" fill="#0d1230" opacity="0.88" stroke="#7d95ff" stroke-width="2" />
+  <text x="1057" y="156" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800">4K UHD</text>
+
+  <!-- Hero Banner Text inside TV -->
+  <text x="168" y="218" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="800">Up to +33K Channels &amp; +120K VOD</text>
+  <text x="168" y="254" fill="#e7eaf7" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500">4K, FHD &amp; HD Channels, EPG TV Guide &amp; AntiFreeze 99% Uptime Servers</text>
+
+  <!-- Status Chips -->
+  <rect x="168" y="280" width="184" height="38" rx="10" fill="#ffffff" opacity="0.16" />
+  <text x="260" y="305" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">1 to 5 Devices</text>
+  <rect x="368" y="280" width="196" height="38" rx="10" fill="#ffffff" opacity="0.16" />
+  <text x="466" y="305" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">M3U &amp; MAG Ready</text>
+
+  <!-- 4 App Category Tiles -->
+  <g transform="translate(140, 382)">
+    <!-- Tile 1: Live TV -->
+    <rect x="0" y="0" width="232" height="148" rx="18" fill="url(#tile1)" />
+    <rect x="22" y="22" width="44" height="34" rx="8" fill="#ffffff" opacity="0.22" />
+    <path d="M36 32 L54 39 L36 46 Z" fill="#ffffff" />
+    <text x="22" y="98" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">Live TV</text>
+    <text x="22" y="124" fill="#fdeaea" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">US &amp; Worldwide</text>
+
+    <!-- Tile 2: Movies -->
+    <rect x="256" y="0" width="232" height="148" rx="18" fill="url(#tile2)" />
+    <rect x="278" y="22" width="44" height="34" rx="8" fill="#ffffff" opacity="0.22" />
+    <rect x="288" y="30" width="24" height="18" rx="3" fill="none" stroke="#ffffff" stroke-width="2.5" />
+    <text x="278" y="98" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">Movies</text>
+    <text x="278" y="124" fill="#e8edff" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">4K &amp; FHD On-Demand</text>
+
+    <!-- Tile 3: TV Series -->
+    <rect x="512" y="0" width="232" height="148" rx="18" fill="url(#tile3)" />
+    <rect x="534" y="22" width="44" height="34" rx="8" fill="#ffffff" opacity="0.22" />
+    <circle cx="556" cy="39" r="9" fill="none" stroke="#ffffff" stroke-width="2.5" />
+    <text x="534" y="98" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">TV Series</text>
+    <text x="534" y="124" fill="#ede9fe" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Full Season Libraries</text>
+
+    <!-- Tile 4: Sports -->
+    <rect x="768" y="0" width="232" height="148" rx="18" fill="url(#tile4)" />
+    <rect x="790" y="22" width="44" height="34" rx="8" fill="#ffffff" opacity="0.22" />
+    <circle cx="812" cy="39" r="9" fill="#ffffff" opacity="0.9" />
+    <text x="790" y="98" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="800">Sports 60fps</text>
+    <text x="790" y="124" fill="#dcfce7" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Live Events &amp; PPV</text>
+  </g>
+
+  <!-- Bottom EPG Timeline Bar -->
+  <rect x="140" y="552" width="1000" height="44" rx="12" fill="#0d1230" opacity="0.82" />
+  <rect x="156" y="564" width="140" height="20" rx="6" fill="#2445d6" />
+  <text x="226" y="579" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">EPG TV GUIDE</text>
+  <text x="316" y="579" fill="#b4bbdb" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600">Now Playing: US Sports 4K • Next: National News HD • Instant Activation</text>
+</svg>

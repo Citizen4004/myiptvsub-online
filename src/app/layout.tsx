@@ -34,9 +34,11 @@ export const metadata: Metadata = {
     icon: withBasePath("/icon.svg"),
     apple: withBasePath("/icon.svg"),
   },
-  ...(process.env.NEXT_PUBLIC_GSC_VERIFICATION
-    ? { verification: { google: process.env.NEXT_PUBLIC_GSC_VERIFICATION } }
-    : {}),
+  verification: {
+    google:
+      process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
+      "2jCpTPV8U0O854Hek0ScEFz8pn-MheDtlHns64wqaBk",
+  },
 };
 
 export default function RootLayout({
